@@ -1,0 +1,147 @@
+* {box-sizing:border-box}
+:root {
+    --tinta:#142d2d; --suave:#536869; --verde:#006b58; --linea:#dce6e3;
+    --fondo:#f4f7f6; --papel:#fff; --radio:16px;
+    font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+    color:var(--tinta); background:var(--fondo); font-variant-numeric:tabular-nums;
+}
+body, h1, h2, p {margin:0}
+a {color:inherit;text-decoration:none}
+button,input {font:inherit;color:inherit}
+svg {flex-shrink:0}
+a,button,summary {cursor:pointer}
+:focus-visible {outline:3px solid #3184a4; outline-offset:3px}
+.ancho {width:min(1088px,92%);margin-inline:auto}
+header {background:white;border-bottom:1px solid var(--linea)}
+.barra,nav,.marca,.moneda,.encabezado,.boton,form,.restablecer,.cabecera,.enlace,.persona,footer,.metricas h2 {display:flex;align-items:center}
+.barra {gap:56px;min-height:70px}
+.marca {gap:10px;font-size:24px;font-weight:750;letter-spacing:-1px}
+nav {gap:34px;align-self:stretch}
+nav a {display:flex;align-items:center;position:relative;color:var(--suave);font-weight:550;font-size:14px}
+nav a[aria-current], nav a:hover, .restablecer:hover {color:var(--verde)}
+nav a[aria-current]::after {content:"";height:3px;background:var(--verde);position:absolute;bottom:-1px;width:100%;border-radius:6px 6px 0 0}
+.moneda {gap:10px;margin-left:auto;font-size:13px;color:var(--verde);font-weight:650}
+.moneda span {border-left:1px solid var(--linea);padding-left:10px;font-weight:400;color:var(--suave)}
+.encabezado,.cabecera,footer {justify-content:space-between;gap:12px}
+.encabezado {margin:34px 0 22px;min-height:42px}
+h1 {font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-1.15px}
+h2 {font-size:19px;letter-spacing:-.4px}
+.boton,.restablecer,.todas,.enlace {font-weight:550;gap:8px;font-size:14px;color:var(--verde);white-space:nowrap}
+.boton,input {height:43px;background:#fff;border:1px solid #cbdad6;padding:0 16px;border-radius:9px}
+.boton {justify-content:center}
+.boton:hover {background:#eaf4f1}
+.primario {background:var(--verde);color:#fff;border-color:var(--verde);padding-inline:23px}
+.primario:hover {background:#005748}
+form,.panel,article {border:1px solid var(--linea);border-radius:var(--radio);background:var(--papel);box-shadow:0 2px 4px #14332f03}
+form {padding:19px 23px 21px;gap:16px;align-items:end;margin-bottom:20px}
+label {font-size:13px;font-weight:600;display:grid;gap:6px;color:#415657}
+input {font-weight:500;color:var(--tinta);font-size:15px;width:196px;min-width:0;color-scheme:light;padding:0 12px}
+input::-webkit-calendar-picker-indicator {cursor:pointer;opacity:.74}
+.restablecer,.todas {height:43px;display:flex;align-items:center;padding-inline:8px}
+.restablecer {color:var(--suave)}
+.todas {margin-left:auto}
+.todas:hover,.enlace:hover,.restablecer:hover {text-decoration:underline;text-underline-offset:4px}
+.metricas {display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:18px;margin-bottom:24px}
+article {padding:21px 24px;overflow:hidden;position:relative;isolation:isolate}
+.metricas h2 {font-size:14px;color:var(--suave);gap:9px;font-weight:520;letter-spacing:0}
+.metricas h2 svg {color:var(--verde);width:20px;height:20px}
+.metricas strong {display:block;font-weight:650;font-size:33px;letter-spacing:-1.2px;line-height:1.25;margin-top:11px}
+.destacado {background:linear-gradient(112deg,#005849,#007660);color:#fff;border-color:transparent}
+.destacado h2,.destacado h2 svg {color:#e1faf0}
+.ondas {position:absolute;right:0;bottom:0;fill:none;stroke:#96f1c8;opacity:.32;height:100%;z-index:-1}
+.panel {overflow:hidden}
+.cabecera {padding:20px 24px}
+.fila {display:grid;grid-template-columns:1.5fr .6fr 1fr .8fr 1fr 26px;gap:16px;align-items:center;padding:14px 24px;text-align:right}
+.fila span:first-child {text-align:left}
+.columnas, th {background:#f6f9f8;color:var(--suave);font-size:13px;font-weight:550}
+.columnas {padding-block:11px;border-top:1px solid var(--linea)}
+details,td,th {border-top:1px solid var(--linea)}
+summary::-webkit-details-marker {display:none}
+summary {list-style:none;transition:background .15s}
+summary:hover,details[open] {background:#f6fbf9}
+summary > svg {justify-self:end;color:#526b65}
+details[open] summary > svg {transform:rotate(180deg)}
+small {position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+.persona {gap:12px;font-weight:550}
+.avatar {display:inline-grid;place-items:center;flex-shrink:0;background:#d8f3e9;color:#0d6656;font-size:13px;font-weight:650;width:36px;height:36px;border-radius:50%}
+.a2 {background:#eae6ff;color:#625297}
+.a3 {background:#ffecd6;color:#94532e}
+.a4 {background:#e0edff;color:#2c5996}
+.etiqueta {font-size:13px;padding:4px 10px;border-radius:7px;background:#edf1f1;color:#536765;font-weight:600;white-space:nowrap}
+.activa {background:#dcf5e9;color:#00604c}
+.desglose {padding:0 26px 18px 72px;color:var(--suave);font-size:14px}
+.desglose ul {padding:0;list-style:none;display:flex;gap:12px;flex-wrap:wrap;margin:0 0 12px}
+.desglose li {padding:6px 10px;border:1px solid var(--linea);background:white;border-radius:7px}
+.desglose b {color:var(--tinta);margin-left:6px;display:inline-block}
+footer {font-size:12px;color:var(--suave);margin-block:24px}
+table {border-collapse:collapse;width:100%;text-align:right}
+td,th {padding:14px 24px}
+td:first-child,th:first-child,td:nth-child(2):has(.persona),th:nth-child(2):nth-last-child(2) {text-align:left}
+td:last-child {font-weight:600}
+.aviso {margin:18px 0;padding:15px 18px;background:#e3f3ec;border-radius:10px;color:#245146}
+.error {background:#ffebe5;color:#983921}
+.introduccion {max-width:680px;margin-bottom:24px;color:var(--suave);font-size:16px}
+@media(max-width:940px) {
+    .moneda span {display:none}
+    form {flex-wrap:wrap;gap:12px}
+    input {width:100%}
+    label {flex:1}
+    .todas {margin-left:0}
+    .metricas {gap:12px}
+    article {padding:18px}
+    .fila {gap:10px}
+}
+@media(max-width:760px) {
+    .barra {gap:28px}
+    .todas, .restablecer {height:32px}
+    form {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:16px}
+    form .todas {grid-column:1/-1;justify-self:center}
+    .restablecer {align-self:center;justify-content:center}
+    .metricas {grid-template-columns:1fr 1fr}
+    .destacado {grid-column:1/-1}
+    .metricas strong {font-size:26px}
+    .metricas h2 {font-size:13px}
+    .metricas h2 svg {width:16px}
+    .cabecera {padding:16px}
+    .fila {padding:14px 16px;gap:8px;grid-template-columns:1.6fr .65fr 1fr .75fr 1fr 18px}
+    .persona {gap:8px}
+    td,th {padding:12px 10px}
+    .columnas {font-size:12px}
+}
+@media(max-width:640px) {
+    .barra {flex-wrap:wrap;gap:0;padding-top:14px}
+    nav {order:3;width:100%;gap:0;justify-content:space-between;height:46px}
+    .moneda span {display:inline}
+    .encabezado {margin:23px 0 16px;flex-wrap:wrap}
+    .encabezado .boton {font-size:13px;height:36px;padding:0 10px}
+    h2 {font-size:17px}
+    .cabecera .enlace {font-size:13px;gap:3px}
+    article {padding:15px}
+    .metricas h2 {gap:5px}
+    .metricas strong {font-size:24px;margin-top:8px}
+    .destacado strong {font-size:30px}
+    form {margin-bottom:14px}
+    input {padding-inline:6px;font-size:14px;-webkit-appearance:none}
+    .columnas {display:none}
+    .fila {grid-template-columns:1fr 1.15fr 1fr 20px;grid-template-areas:"persona persona comision icono" "cantidad monto tasa tasa";text-align:left;row-gap:13px}
+    .fila .persona {grid-area:persona}
+    .fila .cantidad {grid-area:cantidad}
+    .fila .monto {grid-area:monto;text-align:center}
+    .fila .tasa {grid-area:tasa;text-align:right}
+    .fila strong {grid-area:comision;text-align:right}
+    .fila > svg {grid-area:icono}
+    small {display:block;position:static;width:auto;height:auto;clip-path:none;font-size:12px;color:var(--suave);margin-bottom:4px;font-weight:400}
+    .desglose {padding:0 16px 14px}
+    table {font-size:13px}
+    td,th {padding:12px 7px}
+    td .avatar {display:none}
+    footer {align-items:start;font-size:11px}
+    footer span {text-align:right}
+}
+@media(max-width:400px) {
+    .metricas h2 svg,.moneda span {display:none}
+    .metricas h2 {font-size:12px}
+    .metricas strong {font-size:22px}
+    .primario {padding-inline:6px}
+    td,th {font-size:12px;padding:10px 5px}
+}

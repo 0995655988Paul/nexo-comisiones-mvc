@@ -1,0 +1,15 @@
+/vendor/
+.env
+.vercel/
+.DS_Store
+.phpunit.cache/
+.phpunit.result.cache
+/writable/*.db*
+/writable/*/*
+!/writable/*/index.html
+/docs/Tutorial.mp4
+
+*.mp4
+*.srt
+*.docx
+*.zip

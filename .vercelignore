@@ -1,0 +1,10 @@
+.env
+.git
+vendor/
+docs/
+tests/
+*.mp4
+*.zip
+writable/*.db*
+writable/logs/*.log
+.DS_Store

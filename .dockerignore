@@ -1,0 +1,13 @@
+vendor
+.env
+.git
+.vercel
+docs
+tests
+*.mp4
+*.zip
+writable/*.db*
+writable/logs/*.log
+writable/cache/*
+!writable/cache/index.html
+.DS_Store
