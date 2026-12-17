@@ -1,4 +1,6 @@
-# Nexo · Comisiones por vendedor en CodeIgniter 4
+# Nexo, comisiones por vendedor en CodeIgniter 4
+
+**[Abrir la aplicación en Vercel](https://nexo-comisiones-mvc.vercel.app/)**
 
 Proyecto de Ingeniería Web de **Paul Chuquitarco**. El usuario elige dos fechas y obtiene el total vendido, la tasa y la comisión de cada vendedor. El cálculo se realiza en PHP con datos de SQLite. Los ocho movimientos del [ejercicio explicado por el docente en Loom](https://www.loom.com/share/6b77b2f85d394a91a02b92344def4266) vienen precargados.
 
@@ -8,6 +10,10 @@ La grabación de la solución está pendiente de publicación.
 
 ## Enlaces
 
+- [Resumen del 2 al 26 de junio de 2025](https://nexo-comisiones-mvc.vercel.app/?desde=2025-06-02&hasta=2025-06-26) con USD 170 de comisión.
+- [Misma consulta hasta el día 23](https://nexo-comisiones-mvc.vercel.app/?desde=2025-06-02&hasta=2025-06-23) con USD 90 de comisión.
+- [Ventas incluidas](https://nexo-comisiones-mvc.vercel.app/ventas) y [reglas de comisión](https://nexo-comisiones-mvc.vercel.app/reglas).
+- [Descargar el ejemplo en CSV](https://nexo-comisiones-mvc.vercel.app/exportar?desde=2025-06-02&hasta=2025-06-26)
 - [Repositorio y código fuente](https://github.com/0995655988Paul/nexo-comisiones-mvc)
 - [Contacto de Paul Chuquitarco en GitHub](https://github.com/0995655988Paul)
 
